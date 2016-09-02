@@ -12,7 +12,8 @@ Laika comes with built-in support to fetch data directly from Google Analytics.
 
 To fetch data from a Google Analytics profile, use `fetchData()` and pass the [GAPI filter control](https://github.com/erebusnz/gapi-google-analytics-php-interface/blob/wiki/UsingFilterControl.md) language for your query.
 
-You can optionally wrap a fetch call with `dePercent()` to divide the result by `100`, writing a decimal ratio to the database instead of a percent.
+- There are many more metrics that can be retrieved from Google Analytics. Take a look at Google's [Dimensions & Metrics Explorer](https://developers.google.com/analytics/devguides/reporting/core/dimsmets) to view more possibilities.
+- You can optionally wrap a fetch call with `dePercent()` to divide the result by `100`, writing a decimal ratio to the database instead of a percent.
 
 #### Examples
 
