@@ -1,4 +1,4 @@
-![Laika logo](https://raw.githubusercontent.com/gaelanlloyd/liaka/master/images/logo-laika-100h-black-cropped.png)
+![Laika logo](https://raw.githubusercontent.com/gaelanlloyd/laika/master/images/logo-laika-100h-black-cropped.png)
 
 Welcome to the Laika wiki!
 
