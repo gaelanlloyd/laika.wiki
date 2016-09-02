@@ -1,6 +1,12 @@
+## Shortcut
+
+You can quickly create this database structure by importing the [provided template file](https://github.com/gaelanlloyd/liaka/blob/master/samples/database-schema.sql).
+
+## Database schema
+
 Laika requires a database with tables set up in the following manner:
 
-## Table: `data`
+### Table: `data`
 
 | Column | Type |
 | --- | --- |
@@ -10,7 +16,7 @@ Laika requires a database with tables set up in the following manner:
 | data_id | smallint |
 | value | float |
 
-## Table: `goals`
+### Table: `goals`
 
 | Column | Type |
 | --- | --- |
@@ -20,14 +26,14 @@ Laika requires a database with tables set up in the following manner:
 | gan_profile | tinytext |
 | gan_goal_id | tinyint |
 
-## Table: `menu_groups`
+### Table: `menu_groups`
 
 | Column | Type |
 | --- | --- |
 | id | int, auto-increment |
 | group_name | tinytext |
 
-## Table: `menu_items`
+### Table: `menu_items`
 
 | Column | Type |
 | --- | --- |
@@ -38,7 +44,7 @@ Laika requires a database with tables set up in the following manner:
 | report_header | tinytext |
 | report_description | text |
 
-## Table: `metrics`
+### Table: `metrics`
 
 | Column | Type |
 | --- | --- |
@@ -47,7 +53,7 @@ Laika requires a database with tables set up in the following manner:
 | is_global | tinyint |
 | operation | text |
 
-## Table: `sites`
+### Table: `sites`
 
 | Column | Type |
 | --- | --- |
