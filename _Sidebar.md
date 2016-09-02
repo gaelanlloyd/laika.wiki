@@ -7,7 +7,7 @@
 	- [5. Fetch data](Fetch-data)
 
 - #### Reference
-	- [Database template file](https://github.com/gaelanlloyd/liaka/blob/master/samples/database-schema.sql)
+	- [Database template file](https://github.com/gaelanlloyd/laika/blob/master/samples/database-schema.sql)
 	- [Database schema](Database-schema)
 
 - #### Functions
