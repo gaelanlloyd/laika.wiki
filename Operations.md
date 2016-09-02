@@ -10,10 +10,32 @@ Laika comes with built-in support to fetch data directly from Google Analytics.
 
 ### Direct value fetching
 
-It's very straightforward to fetch data from individual measurements in a Google Analytics profile.
+To fetch data from a Google Analytics profile, use `fetchData()` and pass the [GAPI filter control](https://github.com/erebusnz/gapi-google-analytics-php-interface/blob/wiki/UsingFilterControl.md) language for your query.
 
-Need to understand the GAPI calls language.
+You can optionally wrap a fetch call with `dePercent()` to divide the result by `100`, writing a decimal ratio to the database instead of a percent.
 
+#### Examples
+
+| Measurement to fetch | Operation to enter into database |
+| --- | --- |
+| Total sessions | fetchData('getSessions','country','sessions');|
+| Percent new sessions (represented as a decimal ratio like 0.25) | dePercent(fetchData('getPercentNewSessions','country','percentNewSessions'));|
+| Average session duration | fetchData('getAvgSessionDuration','country','avgSessionDuration');|
+| Average page views per session | fetchData('getPageviewsPerSession','country','pageviewsPerSession');|
+| Referral traffic | fetchData('getSessions','country','sessions','channelGrouping == Referral');|
+| Organic search traffic | fetchData('getSessions','country','sessions','channelGrouping == Organic Search');|
+| Direct traffic | fetchData('getSessions','country','sessions','channelGrouping == Direct');|
+| Paid search traffic | fetchData('getSessions','country','sessions','channelGrouping == Paid Search');|
+| Social media traffic | fetchData('getSessions','country','sessions','channelGrouping == Social');|
+| Mobile device traffic | fetchData('getSessions','country','sessions','deviceCategory == mobile');|
+| Tablet device traffic | fetchData('getSessions','country','sessions','deviceCategory == tablet');|
+| Desktop traffic | fetchData('getSessions','country','sessions','deviceCategory == desktop');|
+| Bounce rate (represented as a decimal ratio like 0.25) | dePercent(fetchData('getBounceRate','country','bounceRate'));|
+| Decimal ratio of referral bounce traffic | dePercent(fetchData('getBounceRate','country','bounceRate','channelGrouping == Referral'));|
+| Decimal ratio of organic search traffic | dePercent(fetchData('getBounceRate','country','bounceRate','channelGrouping == Organic Search'));|
+| Get visits from United States | fetchDataCountryVisits('United States');|
+| Get visits from United Kingdom | fetchDataCountryVisits('United Kingdom');|
+| Get visits from Germany | fetchDataCountryVisits('Germany');|
 
 ### Goal value fetching
 
