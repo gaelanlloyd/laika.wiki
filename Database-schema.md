@@ -1,6 +1,6 @@
 ## Shortcut
 
-You can quickly create this database structure by importing the [provided template file](https://github.com/gaelanlloyd/liaka/blob/master/samples/database-schema.sql).
+You can quickly create this database structure by importing the [provided template file](https://github.com/gaelanlloyd/laika/blob/master/samples/database-schema.sql).
 
 ## Database schema
 
