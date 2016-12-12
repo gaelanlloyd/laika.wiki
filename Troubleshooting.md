@@ -26,3 +26,11 @@ Ensure that the system's clock is synchronized using NTP.  If the system clock i
 ### Solution
 
 Ensure that you have [added the Google service reporting user to the Google Analytics property.](https://github.com/erebusnz/gapi-google-analytics-php-interface#instructions-for-setting-up-a-google-service-account-for-use-with-gapi) shown in the error, and that you have given that reporting user the appropriate permissions.
+
+***
+
+## Chart series labels are missing.
+
+### Solution
+
+If the $sitesAsSeries parameter of getData() is TRUE, be sure to also pass $sitesAsSeries = TRUE to writeReport().
