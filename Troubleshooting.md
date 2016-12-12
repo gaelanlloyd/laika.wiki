@@ -16,3 +16,11 @@
 Ensure that the system's clock is synchronized using NTP.  If the system clock is too far out of sync, GAPI authentication will fail.
 
 - https://github.com/erebusnz/gapi-google-analytics-php-interface/issues/145
+
+## GAPI: User does not have sufficient permissions for this profile.
+
+	PHP Fatal error:  Uncaught exception 'Exception' with message 'GAPI: Failed to request report data. Error: "User does not have sufficient permissions for this profile."' in /home/gaelan/git/laika/plugins/gapi.class.php:208
+
+### Solution
+
+Ensure that you have [added the Google service reporting user to the Google Analytics property.](https://github.com/erebusnz/gapi-google-analytics-php-interface#instructions-for-setting-up-a-google-service-account-for-use-with-gapi) shown in the error, and that you have given that reporting user the appropriate permissions.
