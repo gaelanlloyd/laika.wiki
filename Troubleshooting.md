@@ -17,6 +17,8 @@ Ensure that the system's clock is synchronized using NTP.  If the system clock i
 
 - https://github.com/erebusnz/gapi-google-analytics-php-interface/issues/145
 
+***
+
 ## GAPI: User does not have sufficient permissions for this profile.
 
 	PHP Fatal error:  Uncaught exception 'Exception' with message 'GAPI: Failed to request report data. Error: "User does not have sufficient permissions for this profile."' in /home/gaelan/git/laika/plugins/gapi.class.php:208
