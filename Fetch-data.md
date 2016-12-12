@@ -4,7 +4,7 @@ Congratulations!  You're now ready to put Laika to work to start fetching data o
 
 From within Laika's installation folder, run:
 
-	php ./fetch.db [pack-member-domain-name] [date]
+	php ./fetch.php [pack-member-domain-name] [date]
 
 | Parameter | Description |
 | --- | --- |
