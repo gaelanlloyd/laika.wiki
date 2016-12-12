@@ -17,3 +17,18 @@ From within Laika's installation folder, run:
 ### Step 5.2. Automate data fetching
 
 Laika fetch operations could be launched from a cron job to completely automate data fetching.  However, manual data items, if required by the environment, will still need to be added to the database through other means.
+
+***
+
+## Other operations
+
+### Retroactively fetch data for newly-added sites
+
+It is possible to add new sites to a Laika pack and then retroactively fetch data for those sites.  Simply run manual fetch operations using the following command:
+
+	php ./fetch.php [pack-member-domain-name] [date] [site]
+
+Note:
+
+- The site parameter only accepts a single integer site ID.
+- Manual fetch operations can only be run one month at a time, one site at a time.  So, if you added two sites and need to fetch 6 months of data, you will have 12 commands to run.
