@@ -15,7 +15,7 @@ A report is composed of:
 | $reportData | An array containing the chart data collected from a previous `getData()` call (see the example below) |
 | $customTitle | (Optional) A string that will override the chart title (which defaults to the site's name for simple reports). |
 | $chartCaption | (Optional) A string that will display under the chart title, and above the chart itself, describing what the chart data represents. |
-| $sitesAsSeries | (Optional) Set this to `TRUE` if you want to transpose the sites and metrics data. This will result in a chart showing a single metric with data series for each non-ignored site in your environment. |
+| $sitesAsSeries | (Optional) Set this to `TRUE` if you want to transpose the sites and metrics data. This will result in a chart showing a single metric with data series for each site in your environment with `showData = 1`. |
 
 ### Notes
 
