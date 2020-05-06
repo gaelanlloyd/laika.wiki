@@ -61,7 +61,7 @@ Laika requires a database with tables set up in the following manner:
 | id | int, auto-increment |
 | name | tinytext |
 | alt_name | tinytext |
-| ignore | tinyint |
+| showData | tinyint |
 | fetchData | tinyint |
 | gan_view_id | tinytext |
 | additional_metrics | text |
