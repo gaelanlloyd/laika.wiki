@@ -24,7 +24,7 @@
 | --- | --- |
 | `id` | The auto-incrementing unique identifier for a row. |
 | `name` | Enter the name you want to display in charts for this metric. |
-| `is_global` | If `1`, this metric will be looked up for all non-ignored sites in the system. (Sites with `ignore = 1` aren't processed during the fetch operation.)  If `0`, this metric will not be looked up during a fetch operation unless it is specified by one of the sites under `additional_metrics`. |
+| `is_global` | If `1`, this metric will be looked up for all sites in the system with `showData = 1`. |
 | `gan_view_id` | Instructs Laika which view in Google Analytics to fetch data from. To find this number, browse to the data dashboard in Google Analytics you want to use, then click on **Admin**, then under **View** click on **View settings**.  The **View ID** is at the top of the page, this is the number you want to enter. |
 | `operation` | Learn about [operations](Operations). |
 
