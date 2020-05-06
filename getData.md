@@ -7,8 +7,8 @@
 | Parameter | Description |
 | --- | --- |
 | $reportItem | The metric `id` to fetch data for. |
-| $site | (Optional) A comma-separated string (with no spaces between items) of sites to fetch data for. If not provided, data for all non-ignored sites will be returned. |
-| $sitesAsSeries | (Optional) Set this to `TRUE` if you want to transpose the sites and metric data. This will result in a chart showing a single metric with data series for each non-ignored site in your environment. |
+| $site | (Optional) A comma-separated string (with no spaces between items) of sites to fetch data for. If not provided, data for all sites with `showData = 1` will be returned. |
+| $sitesAsSeries | (Optional) Set this to `TRUE` if you want to transpose the sites and metric data. This will result in a chart showing a single metric with data series for each site with `showData = 1` in your environment. |
 | $useAlternateSiteNames | (Optional) Set this to `TRUE` to return `alt_name` values for each site rather than the default `name` values. |
 
 ### Notes
