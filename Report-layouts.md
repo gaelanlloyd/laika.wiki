@@ -10,7 +10,7 @@ This guide will show you what to enter in the `nav_items` table for the `report_
 
 Simple reports show data in a chart for a given metric, one chart per site in your environment.  If you have three sites listed, you will get three charts.
 
-- Sites with `ignore = 1` will not be displayed.
+- Only sites with `showData = 1` will be displayed.
 - The charts display in ascending order sorted based on the site `id`.
 
 To display a simple report, create a menu item with the following as `report_layout`:
@@ -26,7 +26,7 @@ Where `x` is the metric `id` you wish to display data for.
 Combined reports show multiple metrics in a single chart, one chart per site in your environment.
 
 - You can combine up to 7 metrics in a single chart.
-- Sites with `ignore = 1` will not be displayed.
+- Only sites with `showData = 1` will be displayed.
 - The charts display in ascending order sorted based on the site `id`.
 
 To display a combined report, create a menu item with the following as `report_layout`:
