@@ -10,6 +10,7 @@
 | `name` | Enter the name you want to display in charts for this site. |
 | `alt_name` | (Optional) Provide an alternate name that you want to use for the site, useful in some instances when customizing the charts is necessary. |
 | `ignore` | `0` by default, or `1` to instruct the fetching script to not try and fetch data for this site. |
+| `fetchData` | `1` to instruct the fetching script to collect data for this site, `0` to not collect. |
 | `gan_view_id` | Instructs Laika which view in Google Analytics to fetch data from. To find this number, browse to the data dashboard in Google Analytics you want to use, then click on **Admin**, then under **View** click on **View settings**.  The **View ID** is at the top of the page, this is the number you want to enter. |
 | `additional_metrics` | By default, Laika will fetch data for all items in the `metrics` table where `is_global = 1`. Provide a comma-separated list (with no spaces, like: `1,3,10,23`) for the other metrics that you'd like to fetch for this site. |
 
